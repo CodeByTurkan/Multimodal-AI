@@ -43,8 +43,7 @@ async function generateImageVariation() {
   }
 }
 
-// Ensure sunset.png exists first: uncomment and run generateLocalImage() once
-// generateLocalImage().then(() => generateImageVariation());
+
 // generateImageVariation().catch(console.error);
 
 async function editImage() {
